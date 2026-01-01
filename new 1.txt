@@ -1,0 +1,104 @@
+import { motion } from "framer-motion";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+
+import Head from "next/head";
+
+export default function ManiiStudio() {
+  return (
+    <>
+      <Head>
+        <title>Manii Studio | Professional Reel Shoots in India</title>
+        <meta name="description" content="Manii Studio offers professional Instagram reel shoots for cafes, restaurants, cars, shops and brands across India." />
+        <meta name="keywords" content="reel shoot India, cafe reel shoot, car reel shoot, Instagram reels creator, brand reels" />
+        <meta name="author" content="Manii Studio" />
+        <meta property="og:title" content="Manii Studio – Professional Reel Shoots" />
+        <meta property="og:description" content="Cafe, Car, Brand & Product Reel Shoots | WhatsApp for booking" />
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="en_IN" />
+      </Head>
+
+      <div className="min-h-screen bg-neutral-950 text-white relative">
+      {/* Hero Section */}
+      <section className="h-screen flex flex-col justify-center items-center text-center px-6">
+        <motion.h1
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className="text-5xl md:text-7xl font-bold tracking-wide"
+        >
+          MANII STUDIO
+        </motion.h1>
+        <p className="mt-4 text-lg text-neutral-300">
+          Professional Reel Shoots • Cafe • Car • Brand Content
+        </p>
+        <Button className="mt-6 rounded-2xl">View My Work</Button>
+      </section>
+
+      {/* Reels Section */}
+      <section className="py-20 px-6">
+        <h2 className="text-3xl font-semibold mb-10 text-center">Featured Reels</h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {[1, 2, 3, 4, 5, 6].map((item) => (
+            <Card key={item} className="bg-neutral-900 rounded-2xl">
+              <CardContent className="p-4">
+                <div className="aspect-video bg-neutral-800 rounded-xl flex items-center justify-center">
+                  <span className="text-neutral-400">Add Your Reel Video</span>
+                </div>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </section>
+
+      {/* Pricing Section */}
+      <section className="py-20 bg-neutral-900 px-6">
+        <h2 className="text-3xl font-semibold mb-10 text-center">Shoot Charges</h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+          <Card className="rounded-2xl bg-neutral-950 border-neutral-800">
+            <CardContent className="p-6">
+              <h3 className="text-xl font-semibold">Cafe / Restaurant</h3>
+              <p className="mt-4 text-neutral-400">Starting from ₹3,000 per reel</p>
+            </CardContent>
+          </Card>
+          <Card className="rounded-2xl bg-neutral-950 border-neutral-800">
+            <CardContent className="p-6">
+              <h3 className="text-xl font-semibold">Car / Product</h3>
+              <p className="mt-4 text-neutral-400">Starting from ₹4,000 per reel</p>
+            </CardContent>
+          </Card>
+          <Card className="rounded-2xl bg-neutral-950 border-neutral-800">
+            <CardContent className="p-6">
+              <h3 className="text-xl font-semibold">Shop / Brand</h3>
+              <p className="mt-4 text-neutral-400">Starting from ₹2,500 per reel</p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section className="py-20 px-6 text-center">
+        <h2 className="text-3xl font-semibold mb-6">Contact Manii Studio</h2>
+        <p className="text-neutral-400 mb-2">📍 India</p>
+        <p className="text-neutral-400 mb-2">📧 info@maniistudio.in</p>
+        <p className="text-neutral-400">📱 WhatsApp: +91 XXXXXXXXXX</p>
+      </section>
+
+      {/* WhatsApp Floating Button */}
+      <a
+        href="https://wa.me/91XXXXXXXXXX"
+        target="_blank"
+        className="fixed bottom-6 right-6 bg-green-500 text-white px-6 py-3 rounded-full shadow-lg"
+      >
+        WhatsApp Me
+      </a>
+
+      {/* Footer */}
+            </div>
+
+      <footer className="py-10 text-center text-neutral-500 text-sm">
+        © 2026 Manii Studio | Reel Creator & Commercial Shoots
+      </footer>
+    </div>
+  );
+}
